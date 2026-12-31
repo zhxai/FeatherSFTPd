@@ -1,0 +1,39 @@
+# Build directories and generated build files
+/build/
+/out/
+/dist/
+/release/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+build.ninja
+.ninja_deps
+.ninja_log
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.dll.a
+*.exe
+*.res
+*.rc
+
+# temp
+/temp/
+
+# Release archives
+*.zip
+*.7z
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Editor / IDE files
+.vscode/
+.idea/
+*.user
+*.swp
+*~
